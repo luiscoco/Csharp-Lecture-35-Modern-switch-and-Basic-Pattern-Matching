@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\bin\Debug\net10.0\Prompt16-TemperatureClassification.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\bin\Debug\net10.0\Prompt16-TemperatureClassification.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\bin\Debug\net10.0\Prompt16-TemperatureClassification.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\bin\Debug\net10.0\Prompt16-TemperatureClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\bin\Debug\net10.0\Prompt16-TemperatureClassification.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\refint\Prompt16-TemperatureClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\Prompt16-TemperatureClassification.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt16-TemperatureClassification\obj\Debug\net10.0\ref\Prompt16-TemperatureClassification.dll

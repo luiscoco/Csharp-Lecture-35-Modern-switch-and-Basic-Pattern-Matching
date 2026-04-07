@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\bin\Debug\net10.0\Prompt13-SafeInputHandling.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\bin\Debug\net10.0\Prompt13-SafeInputHandling.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\bin\Debug\net10.0\Prompt13-SafeInputHandling.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\bin\Debug\net10.0\Prompt13-SafeInputHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\bin\Debug\net10.0\Prompt13-SafeInputHandling.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\refint\Prompt13-SafeInputHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\Prompt13-SafeInputHandling.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt13-SafeInputHandling\obj\Debug\net10.0\ref\Prompt13-SafeInputHandling.dll

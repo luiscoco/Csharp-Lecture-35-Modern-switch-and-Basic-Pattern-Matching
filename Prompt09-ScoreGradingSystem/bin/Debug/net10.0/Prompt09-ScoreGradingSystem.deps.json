@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt09-ScoreGradingSystem/1.0.0": {
+        "runtime": {
+          "Prompt09-ScoreGradingSystem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt09-ScoreGradingSystem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

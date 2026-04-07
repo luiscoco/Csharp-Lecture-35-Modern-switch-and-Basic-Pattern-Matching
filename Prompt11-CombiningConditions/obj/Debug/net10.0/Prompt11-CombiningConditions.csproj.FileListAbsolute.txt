@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\bin\Debug\net10.0\Prompt11-CombiningConditions.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\bin\Debug\net10.0\Prompt11-CombiningConditions.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\bin\Debug\net10.0\Prompt11-CombiningConditions.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\bin\Debug\net10.0\Prompt11-CombiningConditions.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\bin\Debug\net10.0\Prompt11-CombiningConditions.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\refint\Prompt11-CombiningConditions.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\Prompt11-CombiningConditions.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt11-CombiningConditions\obj\Debug\net10.0\ref\Prompt11-CombiningConditions.dll

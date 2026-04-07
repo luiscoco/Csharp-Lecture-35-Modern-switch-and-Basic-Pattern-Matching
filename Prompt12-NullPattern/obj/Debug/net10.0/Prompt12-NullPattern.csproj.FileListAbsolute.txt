@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\bin\Debug\net10.0\Prompt12-NullPattern.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\bin\Debug\net10.0\Prompt12-NullPattern.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\bin\Debug\net10.0\Prompt12-NullPattern.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\bin\Debug\net10.0\Prompt12-NullPattern.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\bin\Debug\net10.0\Prompt12-NullPattern.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\refint\Prompt12-NullPattern.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\Prompt12-NullPattern.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt12-NullPattern\obj\Debug\net10.0\ref\Prompt12-NullPattern.dll

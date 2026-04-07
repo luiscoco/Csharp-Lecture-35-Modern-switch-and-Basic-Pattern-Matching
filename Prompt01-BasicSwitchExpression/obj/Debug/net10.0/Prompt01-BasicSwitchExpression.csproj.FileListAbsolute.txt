@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\bin\Debug\net10.0\Prompt01-BasicSwitchExpression.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\bin\Debug\net10.0\Prompt01-BasicSwitchExpression.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\bin\Debug\net10.0\Prompt01-BasicSwitchExpression.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\bin\Debug\net10.0\Prompt01-BasicSwitchExpression.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\bin\Debug\net10.0\Prompt01-BasicSwitchExpression.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\refint\Prompt01-BasicSwitchExpression.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\Prompt01-BasicSwitchExpression.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt01-BasicSwitchExpression\obj\Debug\net10.0\ref\Prompt01-BasicSwitchExpression.dll

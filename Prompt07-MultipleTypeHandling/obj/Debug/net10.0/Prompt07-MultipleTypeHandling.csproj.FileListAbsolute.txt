@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\bin\Debug\net10.0\Prompt07-MultipleTypeHandling.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\bin\Debug\net10.0\Prompt07-MultipleTypeHandling.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\bin\Debug\net10.0\Prompt07-MultipleTypeHandling.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\bin\Debug\net10.0\Prompt07-MultipleTypeHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\bin\Debug\net10.0\Prompt07-MultipleTypeHandling.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\refint\Prompt07-MultipleTypeHandling.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\Prompt07-MultipleTypeHandling.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt07-MultipleTypeHandling\obj\Debug\net10.0\ref\Prompt07-MultipleTypeHandling.dll

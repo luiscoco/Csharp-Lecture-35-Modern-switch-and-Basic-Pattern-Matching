@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\bin\Debug\net10.0\Prompt17-SimpleBusinessRule.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\bin\Debug\net10.0\Prompt17-SimpleBusinessRule.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\bin\Debug\net10.0\Prompt17-SimpleBusinessRule.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\bin\Debug\net10.0\Prompt17-SimpleBusinessRule.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\bin\Debug\net10.0\Prompt17-SimpleBusinessRule.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\refint\Prompt17-SimpleBusinessRule.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\Prompt17-SimpleBusinessRule.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt17-SimpleBusinessRule\obj\Debug\net10.0\ref\Prompt17-SimpleBusinessRule.dll

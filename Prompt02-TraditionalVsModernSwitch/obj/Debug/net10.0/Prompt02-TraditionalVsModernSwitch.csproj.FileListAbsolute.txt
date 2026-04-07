@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\bin\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\bin\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\bin\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\bin\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\bin\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\refint\Prompt02-TraditionalVsModernSwitch.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\Prompt02-TraditionalVsModernSwitch.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt02-TraditionalVsModernSwitch\obj\Debug\net10.0\ref\Prompt02-TraditionalVsModernSwitch.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\bin\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\bin\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\bin\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\bin\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\bin\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\refint\Prompt18-RefactorIfElseToSwitch.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\Prompt18-RefactorIfElseToSwitch.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt18-RefactorIfElseToSwitch\obj\Debug\net10.0\ref\Prompt18-RefactorIfElseToSwitch.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\bin\Debug\net10.0\Prompt14-EvenVsOddWithWhen.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\bin\Debug\net10.0\Prompt14-EvenVsOddWithWhen.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\bin\Debug\net10.0\Prompt14-EvenVsOddWithWhen.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\bin\Debug\net10.0\Prompt14-EvenVsOddWithWhen.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\bin\Debug\net10.0\Prompt14-EvenVsOddWithWhen.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\refint\Prompt14-EvenVsOddWithWhen.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\Prompt14-EvenVsOddWithWhen.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt14-EvenVsOddWithWhen\obj\Debug\net10.0\ref\Prompt14-EvenVsOddWithWhen.dll

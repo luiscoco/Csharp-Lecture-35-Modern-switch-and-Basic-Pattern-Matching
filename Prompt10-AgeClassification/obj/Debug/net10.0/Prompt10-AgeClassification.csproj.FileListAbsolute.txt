@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\bin\Debug\net10.0\Prompt10-AgeClassification.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\bin\Debug\net10.0\Prompt10-AgeClassification.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\bin\Debug\net10.0\Prompt10-AgeClassification.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\bin\Debug\net10.0\Prompt10-AgeClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\bin\Debug\net10.0\Prompt10-AgeClassification.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\refint\Prompt10-AgeClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\Prompt10-AgeClassification.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt10-AgeClassification\obj\Debug\net10.0\ref\Prompt10-AgeClassification.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\bin\Debug\net10.0\Prompt05-TypePatternWithIs.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\bin\Debug\net10.0\Prompt05-TypePatternWithIs.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\bin\Debug\net10.0\Prompt05-TypePatternWithIs.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\bin\Debug\net10.0\Prompt05-TypePatternWithIs.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\bin\Debug\net10.0\Prompt05-TypePatternWithIs.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\refint\Prompt05-TypePatternWithIs.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\Prompt05-TypePatternWithIs.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt05-TypePatternWithIs\obj\Debug\net10.0\ref\Prompt05-TypePatternWithIs.dll

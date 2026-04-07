@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\bin\Debug\net10.0\Prompt19-SimplifyComplexLogic.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\bin\Debug\net10.0\Prompt19-SimplifyComplexLogic.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\bin\Debug\net10.0\Prompt19-SimplifyComplexLogic.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\bin\Debug\net10.0\Prompt19-SimplifyComplexLogic.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\bin\Debug\net10.0\Prompt19-SimplifyComplexLogic.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\refint\Prompt19-SimplifyComplexLogic.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\Prompt19-SimplifyComplexLogic.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt19-SimplifyComplexLogic\obj\Debug\net10.0\ref\Prompt19-SimplifyComplexLogic.dll

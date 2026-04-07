@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\bin\Debug\net10.0\Prompt25-RecapProject.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\bin\Debug\net10.0\Prompt25-RecapProject.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\bin\Debug\net10.0\Prompt25-RecapProject.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\bin\Debug\net10.0\Prompt25-RecapProject.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\bin\Debug\net10.0\Prompt25-RecapProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\refint\Prompt25-RecapProject.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\Prompt25-RecapProject.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt25-RecapProject\obj\Debug\net10.0\ref\Prompt25-RecapProject.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\bin\Debug\net10.0\Prompt15-CustomConditionWithWhen.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\bin\Debug\net10.0\Prompt15-CustomConditionWithWhen.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\bin\Debug\net10.0\Prompt15-CustomConditionWithWhen.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\bin\Debug\net10.0\Prompt15-CustomConditionWithWhen.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\bin\Debug\net10.0\Prompt15-CustomConditionWithWhen.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\refint\Prompt15-CustomConditionWithWhen.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\Prompt15-CustomConditionWithWhen.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt15-CustomConditionWithWhen\obj\Debug\net10.0\ref\Prompt15-CustomConditionWithWhen.dll

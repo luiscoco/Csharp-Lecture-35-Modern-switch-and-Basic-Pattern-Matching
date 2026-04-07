@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\bin\Debug\net10.0\Prompt09-ScoreGradingSystem.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\bin\Debug\net10.0\Prompt09-ScoreGradingSystem.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\bin\Debug\net10.0\Prompt09-ScoreGradingSystem.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\bin\Debug\net10.0\Prompt09-ScoreGradingSystem.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\bin\Debug\net10.0\Prompt09-ScoreGradingSystem.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\refint\Prompt09-ScoreGradingSystem.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\Prompt09-ScoreGradingSystem.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt09-ScoreGradingSystem\obj\Debug\net10.0\ref\Prompt09-ScoreGradingSystem.dll

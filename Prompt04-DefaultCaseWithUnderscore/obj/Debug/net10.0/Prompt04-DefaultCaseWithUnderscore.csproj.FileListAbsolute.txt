@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\bin\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\bin\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\bin\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\bin\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\bin\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\refint\Prompt04-DefaultCaseWithUnderscore.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\Prompt04-DefaultCaseWithUnderscore.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt04-DefaultCaseWithUnderscore\obj\Debug\net10.0\ref\Prompt04-DefaultCaseWithUnderscore.dll

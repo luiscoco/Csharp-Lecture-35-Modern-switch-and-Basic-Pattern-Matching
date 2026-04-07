@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\bin\Debug\net10.0\Prompt08-NumberRangeClassification.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\bin\Debug\net10.0\Prompt08-NumberRangeClassification.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\bin\Debug\net10.0\Prompt08-NumberRangeClassification.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\bin\Debug\net10.0\Prompt08-NumberRangeClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\bin\Debug\net10.0\Prompt08-NumberRangeClassification.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\refint\Prompt08-NumberRangeClassification.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\Prompt08-NumberRangeClassification.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt08-NumberRangeClassification\obj\Debug\net10.0\ref\Prompt08-NumberRangeClassification.dll

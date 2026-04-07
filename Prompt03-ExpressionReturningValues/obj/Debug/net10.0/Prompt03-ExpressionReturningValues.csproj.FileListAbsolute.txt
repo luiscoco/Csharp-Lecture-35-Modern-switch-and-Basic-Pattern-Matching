@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\bin\Debug\net10.0\Prompt03-ExpressionReturningValues.exe
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\bin\Debug\net10.0\Prompt03-ExpressionReturningValues.deps.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\bin\Debug\net10.0\Prompt03-ExpressionReturningValues.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\bin\Debug\net10.0\Prompt03-ExpressionReturningValues.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\bin\Debug\net10.0\Prompt03-ExpressionReturningValues.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\refint\Prompt03-ExpressionReturningValues.dll
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.pdb
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\Prompt03-ExpressionReturningValues.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 35 Modern switch and Basic Pattern Matching\Prompt03-ExpressionReturningValues\obj\Debug\net10.0\ref\Prompt03-ExpressionReturningValues.dll
